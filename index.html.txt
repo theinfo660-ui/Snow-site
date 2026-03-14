@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zero To Hero</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+text-align:center;
+margin:0;
+padding:0;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+padding:20px;
+}
+
+.logo{
+width:120px;
+height:120px;
+border-radius:50%;
+background:#1e3a5f;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+font-weight:bold;
+margin:auto;
+}
+
+h1{
+color:#16a34a;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+ul li{
+margin:10px 0;
+font-size:16px;
+}
+
+.btn{
+display:block;
+background:#1e73be;
+color:white;
+padding:15px;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+margin:20px 0;
+}
+
+.btn:hover{
+background:#155a96;
+}
+
+.footer{
+font-size:12px;
+color:#555;
+margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<a class="btn" href="https://t.me/YOURCHANNEL">🚀 JOIN NOW FOR FREE TELEGRAM CHANNEL</a>
+
+<div class="logo">
+ZERO<br>TO<br>HERO
+</div>
+
+<h1>Zero To Hero</h1>
+
+<ul>
+<li>✅ Nifty, BankNifty & Options calls with 90% accuracy</li>
+<li>✅ 1-4 Risk Reward Ratio • Daily 2–3 calls</li>
+<li>✅ Target 100+ Points Daily • Most Trusted Channel</li>
+</ul>
+
+<h3>Join Today For FREE 🚀</h3>
+
+<a class="btn" href="https://t.me/YOURCHANNEL">🚀 JOIN NOW FOR FREE TELEGRAM CHANNEL</a>
+
+<div class="footer">
+<b>Disclaimer:</b> Educational content only. Not SEBI registered. Trading involves risk.
+</div>
+
+</div>
+
+</body>
+</html>
